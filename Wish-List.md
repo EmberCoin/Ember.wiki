@@ -4,3 +4,4 @@
 * Tip capability (a la Steemit or Reddcoin)
 * Vote capability
 * Decentralized capable nodes? (as an alternative to master nodes)
+* Exponential curve implemented into difficulty shaping (so much less start and stop behavior)
