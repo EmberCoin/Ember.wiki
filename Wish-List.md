@@ -9,3 +9,4 @@
 - [ ] 0 Padded decimal values printf-ing
 - [ ] News Area pulled from webserver
 - [ ] Connection count, stake weight, network weight, etc, could be displayed in always-visible labels under the wallet summary in the overview
+- [ ] VPS (Virtual Private Server)
