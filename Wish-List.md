@@ -7,3 +7,5 @@
 - [ ] Exponential curve implemented into difficulty shaping (so much less start and stop behavior)
 - [ ] Coin Burn since max supply was exceeded
 - [ ] 0 Padded decimal values printf-ing
+- [ ] News Area pulled from webserver
+- [ ] Connection count, stake weight, network weight, etc, could be displayed in always-visible labels under the wallet summary in the overview
