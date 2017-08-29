@@ -10,3 +10,4 @@
 - [ ] News Area pulled from webserver
 - [ ] Connection count, stake weight, network weight, etc, could be displayed in always-visible labels under the wallet summary in the overview
 - [ ] VPS (Virtual Private Server)
+- [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex)
