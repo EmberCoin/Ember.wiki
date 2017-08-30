@@ -11,3 +11,4 @@
 - [ ] Connection count, stake weight, network weight, etc, could be displayed in always-visible labels under the wallet summary in the overview
 - [ ] VPS (Virtual Private Server)
 - [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex)
+- [ ] Minimum to hold coins (and let stake, but not TX) while the coins you're sending aren't the matured ones. (@Thales454)
