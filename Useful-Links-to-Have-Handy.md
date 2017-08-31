@@ -14,4 +14,5 @@ Exchanges
 
 Pools 
 -----
-* http://coinminers.net/
+* http://coinminers.net/     (under pool named "special")
+* http://pool.snowmancoins.com/
