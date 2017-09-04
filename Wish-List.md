@@ -12,3 +12,5 @@
 - [ ] VPS (Virtual Private Server)
 - [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex)
 - [ ] Minimum to hold coins (and let stake, but not TX) while the coins you're sending aren't the matured ones. (@Thales454)
+- [] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN
+- [] With great substantial comes a great vision
