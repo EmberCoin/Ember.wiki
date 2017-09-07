@@ -4,13 +4,13 @@
 - [ ] Tip capability (a la Steemit or Reddcoin)
 - [ ] Vote capability
 - [ ] Decentralized capable nodes? (as an alternative to master nodes)
-- [ ] Exponential curve implemented into difficulty shaping (so much less start and stop behavior)
+- [x] Exponential curve implemented into difficulty shaping (so much less start and stop behavior)
 - [ ] Coin Burn since max supply was exceeded
-- [ ] 0 Padded decimal values printf-ing
+- [x] 0 Padded decimal values printf-ing
 - [ ] News Area pulled from webserver
 - [ ] Connection count, stake weight, network weight, etc, could be displayed in always-visible labels under the wallet summary in the overview
 - [ ] VPS (Virtual Private Server)
-- [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex)
+- [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex) or any type of transaction (@daba321)
 - [ ] Minimum to hold coins (and let stake, but not TX) while the coins you're sending aren't the matured ones. (@Thales454)
 - [ ] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN (@kn9ts)
 - [ ] With great substantial comes a great vision
