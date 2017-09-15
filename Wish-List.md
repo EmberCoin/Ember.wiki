@@ -1,5 +1,5 @@
 # Wish List
-- [ ] Peer discovery (Probably via IRC connections to namecoin's ircd)
+- [x] Peer discovery (Probably via IRC connections to namecoin's ircd)
 - [ ] Master nodes
 - [ ] Tip capability (a la Steemit or Reddcoin)
 - [ ] Vote capability
@@ -12,5 +12,5 @@
 - [ ] VPS (Virtual Private Server)
 - [ ] SMS and email messaging to inform of staking rewards showing up (@Semtex) or any type of transaction (@daba321)
 - [ ] Minimum to hold coins (and let stake, but not TX) while the coins you're sending aren't the matured ones. (@Thales454)
-- [ ] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN (@kn9ts)
+- [x] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN (@kn9ts)
 - [ ] With great substantial comes a great vision
