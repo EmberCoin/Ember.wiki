@@ -14,3 +14,4 @@
 - [ ] Minimum to hold coins (and let stake, but not TX) while the coins you're sending aren't the matured ones. (@Thales454)
 - [x] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN (@kn9ts)
 - [ ] With great substantial comes a great vision
+- [ ] Stake Timers for each inputs (pauses if staking stops and so you don't have to use spreadsheets to track the time for it )
