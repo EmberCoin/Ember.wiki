@@ -15,3 +15,5 @@
 - [x] Give EMB coin a substantial use, Eg. Pay people for powering a decentralized VPN (@kn9ts)
 - [ ] With great substantial comes a great vision
 - [ ] Stake Timers for each inputs (pauses if staking stops and so you don't have to use spreadsheets to track the time for it ) (@Jamie)
+- [ ] Stake weight for each input (@jt42)
+- [ ] Accumulated stake for each input (@jt42)
