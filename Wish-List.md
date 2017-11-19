@@ -17,3 +17,4 @@
 - [ ] Stake Timers for each inputs (pauses if staking stops and so you don't have to use spreadsheets to track the time for it ) (@Jamie)
 - [ ] Stake weight for each input (@jt42)
 - [ ] Accumulated stake for each input (@jt42)
+- [ ] Add Max Cap on token supply
